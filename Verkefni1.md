@@ -34,27 +34,19 @@
  6, 109, 20, 58, 139, 59, 3, 1, 139
 ];
 
-	test.forEach(function(number)
-{
+	test.forEach(function(number){
     
-		if (number % 3 === 0)
-{
+		if (number % 3 === 0){
         
 			number = number + 100
         
 			console.log(number);
     
-			}
+			}   
     
-    
-		else
-{
-        
-			console.log(number);
-    
+		else{
+			console.log(number); 
 		     }
-    
-
 	});
 
 10. 
